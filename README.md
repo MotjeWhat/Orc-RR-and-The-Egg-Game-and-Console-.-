@@ -1,3 +1,5 @@
+Realized as An Agreement Module
+
 # Orc-RR-and-The-Egg-Game-and-Console-.-
 Game and Console to connect, play and chill with., Interacting with other games and society., Will keep you fit., Removes the nessacity of having a TV (for your console).
 Interacting with society will give discounts or free products from alligned companies and make space for programmers and modellers to provide them more work. For the playability itself I want to spark peoples creativity to enroll into a custom RPG. I want to see a race where everybody has to figure out how the game works and see an equal race for every racer to the top.
